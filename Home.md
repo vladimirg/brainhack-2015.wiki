@@ -6,6 +6,7 @@ Work plan & Features:
 1. Vertical sentences - V
 3. Paint the last letter(s) of every word in a different color - V
 3.5 - Make the change of the last letter(s) to be animated - V
+9. Highlight lines on hover - V
 
 2. Change text color to be similar to background color. (=Lower opacity.) On mouse hover - increase opacity to normal levels.
 4. Letter spacing - double the spacing between letters (also words?).
