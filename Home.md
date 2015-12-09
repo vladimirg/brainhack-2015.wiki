@@ -1,3 +1,9 @@
+Reference page - https://he.wikipedia.org/wiki/דיסלקסיה
+
+Work plan:
+Lettering.js - Liat and Vlad
+
+
 Features:
 
 1. Vertical sentences.
